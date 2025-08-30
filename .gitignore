@@ -1,0 +1,17 @@
+# Node.js / Frontend
+frontend/node_modules/
+frontend/package-lock.json
+frontend/.env
+
+# Python / Backend
+backend/__pycache__/
+backend/*.pyc
+backend/.venv/
+backend/env/
+backend/*.env
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
