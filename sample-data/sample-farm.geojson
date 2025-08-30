@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sample Farm"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.218,
+              -25.747
+            ],
+            [
+              28.225,
+              -25.747
+            ],
+            [
+              28.225,
+              -25.742
+            ],
+            [
+              28.218,
+              -25.742
+            ],
+            [
+              28.218,
+              -25.747
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
