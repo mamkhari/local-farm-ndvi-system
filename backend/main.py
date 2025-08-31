@@ -70,6 +70,10 @@ def ndvi_to_png_base64(ndvi_arr, cmap_name='RdYlGn'):
     b64 = base64.b64encode(buf.getvalue()).decode('ascii')
     return b64
 
+@app.get("/")
+async def root():
+    return {"message": "NDVI API Backend running. Use POST /api/ndvi endpoint."}
+
 @app.post('/api/ndvi')
 async def ndvi_endpoint(req: NDVIRequest):
     try:
